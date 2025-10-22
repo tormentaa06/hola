@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>pagina_html_total</title>
+<style>
+    table, td, th {
+        border: 1px solid black; 
+    }
+</style>
+</head>
+<body>
+<table width="100%">
+<tr>
+    <td colspan="3"><h1>Encabezado Principal</h1></td>
+</tr>
+<tr>
+<td colspan="3"><p>Barra de navegación</p></td>
+</tr>
+<tr>
+<td colspan="2"><h2>Contenido Principal</h2>
+<p>Este es el contenido principal de la página</p>
+<h3>Lista ordenada</h3>
+<ol>
+    <li>Elemento 1</li>
+    <li>Elemento 2</li>
+    <li>Elemento 3</li>
+</ol>
+<h3>Enlaces</h3>
+<p>Este es un <a href="https://www.google.com/?hl=es">enlace absoluto a google</a></p>
+<p>Este es un<a href="index.html"> enlace relativo a otra página</a></p>
+<h3>Tabla de Ejemplo</h3>
+<table>
+<tr>
+    <th colspan="2">Encabezado de la tabla</th>
+</tr>
+<tr>
+    <td>Fila 1, Columna 2</td>
+    <td>Fila2, Columna 2</td>
+</tr>
+<tr>
+    <td rowspan="2">Fila 2-3, Columna 1</td>
+    <td>Fila 2, Columna 2</td>
+</tr>
+<tr>
+    <td>Fila 3, Columna 2</td>
+</tr>
+</table>
+<h3>Formulario</h3>
+<form action="/action_page.php">
+    <label for="nombre de usuario">Nombre:</label> 
+    <input type="text" id="nombre de usuario" name="nombre de usuario"> <br><br>
+    <label for="pwd">Contraseña:</label>
+    <input type="contraseña" id="pwd" name="pwd" placeholder="introduce tu contraseña">
+    
+</form>
+<p>Comentarios:</p>
+<form action="/action_page.php">
+    <textarea name="message" rows="3" cols="30"></textarea>
+</form>
+<form action="/action_page.php">
+    <label for="suscribe">Suscribirse:</label>
+    <input type="checkbox" id="suscribe" name="suscribe"> <br> <br>
+    <button type="button">Botón Genérico</button>
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Borrar">
+</form>
+    </td>
+    <td>
+        <h3>Aside o Barra Lateral</h3> 
+        <p>Esta es la barra lateral de la página</p>
+        <h2>Bandera y Escudo de Vigo</h2>
+        <img src="https://styles.redditmedia.com/t5_346bc/styles/communityIcon_ilrselp4zh721.png">
+    </td>
+<tr>
+    <td colspan="3"><p>Pie de página</p></td>
+</tr>
+</table>
+</body>
+</html>
